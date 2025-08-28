@@ -1,0 +1,8 @@
+{
+    "scripts": [
+        "create path (sling:OrderedFolder) /content/dam/mysite",
+        "create path (nt:unstructured) /content/dam/mysite/jcr:content",
+        "set properties on /content/dam/mysite/jcr:content\n  set cq:conf{String} to /conf/mysite\n  set jcr:title{String} to \"My Site\"\nend",
+        "create service user mysite-sysusers \n set ACL for mysite-sysusers \n allow jcr:read on /content \nend"
+    ]
+}
